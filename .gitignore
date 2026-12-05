@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+
+# Служебные файлы редакторов
+.vscode/
+.idea/
+*.swp
+
+# Артефакты сборки и результаты прогонов (см. _local_artifacts/)
+_local_artifacts/
+
+# Результаты прогонов бенчмарков
+benchmark_results_*/
+results_*/
+raw_results.csv
+summary_results.csv
+measurements.csv
+summary.csv
+plot_*.csv
+system_info.txt
+
+# Скомпилированные бинарники
+labA_07
+labA_07_mpi
+*.exe
+*.out.bin
+a.out
+
+# Временные файлы LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Прочее
+*.tmp
+*.bak

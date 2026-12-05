@@ -1,0 +1,175 @@
+\documentclass[12pt,a4paper]{article}
+
+% --------------------
+% Язык и кодировка
+% --------------------
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+
+% Первый абзац после заголовка тоже начинается с красной строки
+\usepackage{indentfirst}
+
+% --------------------
+% Математика
+% --------------------
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+% --------------------
+% Изображения и таблицы
+% --------------------
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{array}
+
+% --------------------
+% Листинги программного кода
+% --------------------
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{listingsutf8}
+
+% --------------------
+% Настройка страницы
+% --------------------
+\usepackage[
+    a4paper,
+    left=30mm,
+    right=15mm,
+    top=20mm,
+    bottom=20mm
+]{geometry}
+
+% --------------------
+% Межстрочный интервал
+% --------------------
+\usepackage{setspace}
+\onehalfspacing
+
+% --------------------
+% Гиперссылки
+% --------------------
+\usepackage[hidelinks]{hyperref}
+
+% --------------------
+% Настройка листингов
+% --------------------
+\lstset{
+    language=C++,
+    inputencoding=utf8,
+    extendedchars=false,
+    basicstyle=\ttfamily\small,
+    numbers=left,
+    numberstyle=\tiny,
+    stepnumber=1,
+    numbersep=8pt,
+    breaklines=true,
+    breakatwhitespace=false,
+    showstringspaces=false,
+    tabsize=4,
+    frame=single,
+    captionpos=b,
+    keepspaces=true,
+    commentstyle=\color{gray}\ttfamily,
+    keywordstyle=\color{blue}\bfseries,
+    stringstyle=\color{red}
+}
+
+\usepackage{pgfplots}
+\usepackage{pgfplotstable}
+
+\pgfplotsset{compat=1.18}
+
+\usepackage{microtype}
+
+\begin{document}
+
+% ====================
+% Титульная страница
+% ====================
+
+\begin{titlepage}
+    \begin{center}
+
+        Санкт-Петербургский государственный университет
+
+        \vspace{3cm}
+
+        {\large ОТЧЁТ}
+
+        \vspace{0.5cm}
+
+        по лабораторной работе №1
+
+        \vspace{0.5cm}
+
+        {\large
+        Исследование параллельных вычислений
+        с использованием OpenMP
+        }
+
+        \vspace{2cm}
+
+    \end{center}
+
+    \begin{flushright}
+        Выполнил:
+
+        Сысолятин Данила Николаевич
+
+        Группа:
+
+        26.М71-мм
+
+        \vspace{0.5cm}
+
+        Преподаватель:
+
+        Немнюгин Сергей Андреевич
+    \end{flushright}
+
+    \vfill
+
+    \begin{center}
+        Санкт-Петербург
+
+        2026
+    \end{center}
+
+\end{titlepage}
+
+% ====================
+% Содержание
+% ====================
+
+\tableofcontents
+\newpage
+
+% ====================
+% Основные разделы
+% ====================
+
+\input{sections/task}
+\input{sections/configuration}
+\input{sections/analysis}
+\input{sections/parallelization}
+\input{sections/experiments}
+\input{sections/conclusion}
+
+\appendix
+
+\section{Исходный код программы}
+
+В приложении представлен полный исходный код
+программы, использовавшейся для проведения
+экспериментов и исследования эффективности
+распараллеливания с помощью OpenMP.
+
+\lstinputlisting[
+    caption={Исходный код программы на C++ с использованием OpenMP},
+    label={lst:source}
+]{code/main.cpp}
+
+\end{document}
